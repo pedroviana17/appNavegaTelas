@@ -37,11 +37,13 @@ style={styles.texto2}
                <TextInput
             style={styles.caixa}
             placeholder="Senha:"
+            secureTextEntry={true}
             ></TextInput>
 
                     <TextInput
             style={styles.caixa}
             placeholder="Confirme sua senha:"
+            secureTextEntry={true}
             ></TextInput>
 
 
@@ -65,16 +67,16 @@ style={styles.texto2}
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#bff1f7ff',
+    backgroundColor: '#F4EFE6',
     alignItems: 'center',
     justifyContent: 'center',
   },
   caixa:{
     backgroundColor: "#ffffffff",
     borderRadius: 7,
-    height: 57,
+    height: 47,
     width: 277,
-    marginBottom: 5,
+    marginBottom: 7,
 },
 texto1:{
   textAlign:"center",

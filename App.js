@@ -78,9 +78,9 @@ export default function App() {
         options={{
           title: 'Aplicativo do Pedro',
           headerStyle:{
-            backgroundColor:"#5cb7efff"
+            backgroundColor:"#F4EFE6"
           },
-          headerTintColor: '#FFF',
+          headerTintColor: '#A65D43',
           headerShow: true
         }}
         

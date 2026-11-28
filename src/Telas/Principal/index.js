@@ -4,22 +4,33 @@ import { StyleSheet, Text, View, Button, Image,TextInput } from "react-native";
 export default function Principal({navigation}){
     return(
         <View style={styles.container}>
-          <View>
+          <View style={styles.arealogo}>
             <View style={styles.simbolo}>
-                <Text style={styles.letralogo}>E.</Text>
-            </View>
+                <Text style={styles.letralogo}>E</Text>
+            </View>   
+              <Text style={styles.nomelogo}>Educode</Text>
 
           </View>
           <View>
-         <Image
+         {/*<Image
             source={require('../../../assets/Logo.png')}
             style={styles.imagem}
             resizeMode="contain"
             
-            ></Image>
+            ></Image> */}
+          <View style={styles.area}>
+            <View style={styles.center}>
+              <View style={styles.nomecenter}>
+                <Text style={{fontSize: 47, color: '#D8C5A9', fontWeight: 'bold'}}>
+                  {'</>'}
+                </Text>
+              </View>
+            </View>
+           </View>
          
-            <Text style={styles.nomelogo}>Educode</Text>
-            <Text style={styles.subtitulo}>Solte Sua Imaginação | EduCode aonde a Criativadade e os Codiguinhos andam juntos</Text>
+            
+            <Text style={styles.subtitulo}> EduCode aonde a criatividade se transforma</Text>
+            
 
           </View>
              <View style={styles.areabotao}>
@@ -31,6 +42,7 @@ export default function Principal({navigation}){
 
             </Button>
             </View>
+            
         </View>
     )
 }
@@ -53,23 +65,54 @@ imagem:{
     alignContent: 'center'
 },
 simbolo:{
-width: 77,
-height:77,
+width: 47,
+height:47,
 borderWidth:2,
 borderColor: '#A65D43',
-alignItems:'center',
-justifyContent: 'center', 
+backgroundColor: '#A65D43',
 borderRadius: 17,
-transform: [{ rotate: '45deg' }],
-padding: 27,
-marginBottom: 27
+justifyContent: 'center',
+alignItems: 'center',
 },
+
+
+arealogo:{
+  position: 'absolute',
+  top: 27,
+  left: 27,
+   flexDirection:'row',
+   alignItems: 'center',
+  gap: 17
+
+},
+center:{
+width: 177,
+height: 177,
+backgroundColor: '#A65D43',
+borderRadius: 27,
+alignItems: 'center',
+justifyContent: 'center'
+
+},
+area:{
+flex:2,
+width: 477,
+alignItems: 'center',
+justifyContent: 'center'
+},
+nomecenter:{
+justifyContent: 'center',
+alignItems: 'center'
+},
+
+
 
   letralogo:{
   fontSize: 17,
   fontWeight: 'bold',
-  color: "#A65D43", 
-  transform: [{ rotate: '-45deg' }]
+  color: "#ffffffff", 
+  
+  
 
 },
 
@@ -78,7 +121,8 @@ fontSize: 27,
 fontWeight: 'bold',
 letterSpacing: 2,
 marginTop:27,
-color: '#24231F'
+color: '#24231F',
+transform:[{translateY: -17}]
 },
 
 subtitulo:{
@@ -86,7 +130,8 @@ subtitulo:{
     color: '#786C60',
     textAlign: 'center',
     lineHeight: 27,
-    marginTop:7
+    marginTop:7,
+    fontWeight: 'bold'
 },
 
 texto:{
@@ -104,7 +149,8 @@ texto:{
         width: 247,
         borderRadius: 7,
         overflow: 'hidden'
- }
+ }, 
+
 
 
 
