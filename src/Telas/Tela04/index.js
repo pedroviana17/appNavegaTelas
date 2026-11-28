@@ -1,5 +1,5 @@
 import React from "react";
-import { StyleSheet, Text, View, Button } from "react-native";
+import { StyleSheet, Text, View, Button, TouchableOpacity} from "react-native";
 
 export default function Tela04({navigation}){
     return(
@@ -20,38 +20,60 @@ export default function Tela04({navigation}){
 
           </View>
             <Text> Tela4 </Text>
-            <Button
-            title="Voltar ao menu"
+          <TouchableOpacity 
+            style={styles.caixinha} 
+            placeholder = "Menu"
             onPress={() => navigation.navigate('Tela02')}
-            >
-
-            </Button>
+                 >
+            <Text style={styles.textobotao}>Voltar ao Menu</Text>
+            </TouchableOpacity>
         </View>
     )
 }
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#bff1f7ff',
+    backgroundColor: '#F4EFE6',
     alignItems: 'center',
     justifyContent: 'center',
   },
- fundo:{
-    height:277,
-    width:277,
-    borderWidth:5,
-    borderRadius:7,
-    backgroundColor: '#ffffffff',
-    borderColor: '#9cd6f1',
-    marginBottom:7,
+  fundo: {
+    height: 347,
+    width: 307,
+    borderWidth: 5,
+    borderRadius: 7,
+    backgroundColor: '#FFFFFF',
+    borderColor: '#D8BBA3',
+    marginBottom: 17,
+    justifyContent: 'center',
+    padding: 17,
+    gap: 7,
   },
-   texto:{
+  texto: {
     fontSize: 27,
-    alignItems: 'center',
-    fontFamily: 'Monoespace'
+    textAlign: 'center',
+    fontFamily: 'monospace',
+    fontWeight: 'bold',
+    color: '#8C513B',
+    marginBottom: 17,
   },
-  texto2:{
-    fontSize:15,
-  }
-
-})
+  texto2: {
+    fontSize: 15,
+    color: '#6B4939',
+  },
+  caixinha: {
+    backgroundColor: '#A65D43',
+    width: 277,
+    height: 37,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderRadius: 7,
+    marginTop: 27,
+  },
+  textobotao: {
+    color: '#FFFFFF',
+    fontSize: 17,
+    fontWeight: 'bold',
+    textAlign: 'center',
+  },
+});

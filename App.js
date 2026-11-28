@@ -72,108 +72,95 @@ export default function App() {
         
         
         <Stack.Screen
-        
-        name ='Tela01'
-        component={Tabs}
-        options={{
-          title: 'Aplicativo do Pedro',
-          headerStyle:{
-            backgroundColor:"#F4EFE6"
-          },
-          headerTintColor: '#A65D43',
-          headerShow: true
-        }}
-        
-        ></Stack.Screen>
+  name='Tela01'
+  component={Tabs}
+  options={{
+    title: 'Menu Principal',
+    headerStyle: {
+      backgroundColor: '#F4EFE6'
+    },
+    headerTintColor: '#A65D43',
+    headerShow: true
+  }}
+/>
 
-        <Stack.Screen
-        
-        name='Tela02' component={Tela02}
-        options={{
-          title: 'Aplicativo do Pedro',
-          headerStyle:{
-            backgroundColor:"#5cb7efff"
-          },
-          headerTintColor: '#FFF',
-          headerShow: true
-        }}
-        
-        ></Stack.Screen>
+<Stack.Screen
+  name='Tela02'
+  component={Tela02}
+  options={{
+    title: 'Escolha uma opção',
+    headerStyle: {
+      backgroundColor: '#F4EFE6'
+    },
+    headerTintColor: '#A65D43',
+    headerShow: true
+  }}
+/>
 
-         <Stack.Screen
-        
-        name='Tela03' component={Tela03}
-        options={{
-          title: 'Aplicativo do Pedro',
-          headerStyle:{
-            backgroundColor:"#5cb7efff"
-          },
-          headerTintColor: '#FFF',
-          headerShow: true
-        }}
-        
-        ></Stack.Screen>
+<Stack.Screen
+  name='Tela03'
+  component={Tela03}
+  options={{
+    title: 'Dicas de JavaScript',
+    headerStyle: {
+      backgroundColor: '#F4EFE6'
+    },
+    headerTintColor: '#A65D43',
+    headerShow: true
+  }}
+/>
 
+<Stack.Screen
+  name='Tela04'
+  component={Tela04}
+  options={{
+    title: 'Tela 04',
+    headerStyle: {
+      backgroundColor: '#F4EFE6'
+    },
+    headerTintColor: '#A65D43',
+    headerShow: true
+  }}
+/>
 
-        <Stack.Screen
-        
-        name='Tela04' component={Tela04}
-        options={{
-          title: 'Aplicativo do Pedro',
-          headerStyle:{
-            backgroundColor:"#5cb7efff"
-          },
-          headerTintColor: '#FFF',
-          headerShow: true
-        }}
-        
-        ></Stack.Screen>
+<Stack.Screen
+  name='Tela05'
+  component={Tela05}
+  options={{
+    title: 'Tela 05',
+    headerStyle: {
+      backgroundColor: '#F4EFE6'
+    },
+    headerTintColor: '#A65D43',
+    headerShow: true
+  }}
+/>
 
+<Stack.Screen
+  name='Tela06'
+  component={Tela06}
+  options={{
+    title: 'Tela 06',
+    headerStyle: {
+      backgroundColor: '#F4EFE6'
+    },
+    headerTintColor: '#A65D43',
+    headerShow: true
+  }}
+/>
 
-        <Stack.Screen
-        
-        name='Tela05' component={Tela05}
-        options={{
-          title: 'Aplicativo do Pedro',
-          headerStyle:{
-            backgroundColor:"#5cb7efff"
-          },
-          headerTintColor: '#FFF',
-          headerShow: true
-        }}
-        
-        ></Stack.Screen>
-
-          <Stack.Screen
-        
-        name='Tela06' component={Tela06}
-        options={{
-          title: 'Aplicativo do Pedro',
-          headerStyle:{
-            backgroundColor:"#5cb7efff"
-          },
-          headerTintColor: '#FFF',
-          headerShow: true
-        }}
-        
-        ></Stack.Screen>
-
-          <Stack.Screen
-        
-        name='Tela07
-      ' component={Tela07
-        
-        }
-        options={{
-          title: 'Aplicativo do Pedro',
-          headerStyle:{
-            backgroundColor:"#5cb7efff"
-          },
-          headerTintColor: '#FFF',
-          headerShow: true
-        }}
-        
-        ></Stack.Screen>
+<Stack.Screen
+  name='Tela07'
+  component={Tela07}
+  options={{
+    title: 'Tela 07',
+    headerStyle: {
+      backgroundColor: '#F4EFE6'
+    },
+    headerTintColor: '#A65D43',
+    headerShow: true
+  }}
+/>
           
  
           

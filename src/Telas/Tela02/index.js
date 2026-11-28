@@ -48,7 +48,7 @@ export default function Tela02({ navigation }) {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: '#bff1f7ff',
+        backgroundColor: '#F4EFE6',
         alignItems: 'center',
         justifyContent: 'center',
     },
@@ -56,32 +56,29 @@ const styles = StyleSheet.create({
         fontSize: 27,
         fontWeight: 'bold',
         marginBottom: 7,
-        fontFamily: 'Monoespace',
+        fontFamily: 'Monospace',
+        color: '#6B4939',
     },
-   
     grade: {
         width: "80%",
         flexDirection: 'row',
         flexWrap: 'wrap',
         justifyContent: 'center',
-        gap: 15, 
+        gap: 15,
     },
     caixinha: {
         height: 100,
-        width: 127, 
+        width: 127,
         borderWidth: 7,
-        borderColor: "#85c9f7ff",
+        borderColor: '#D8BBA3',
         justifyContent: "center",
         alignItems: "center",
         borderRadius: 7,
-        backgroundColor: '#9fe0faff',
-
-        
+        backgroundColor: '#EBD8C5',
     },
     textobotao: {
-        color: "#527d85ff",
-        fontWeight: "bold",
-        alignItems: 'flex-end'
+        color: '#8C513B',
+        fontWeight: 'bold',
+        textAlign: 'center',
     },
-
 });

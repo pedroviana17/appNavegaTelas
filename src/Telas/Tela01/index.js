@@ -1,5 +1,5 @@
 import React from "react";
-import { StyleSheet, Text, View, Button, TextInput } from "react-native";
+import { StyleSheet, Text, View, Button, TextInput, TouchableOpacity } from "react-native";
 
 export default function Tela01({navigation}){
     return(
@@ -45,23 +45,14 @@ style={styles.texto2}
             placeholder="Confirme sua senha:"
             secureTextEntry={true}
             ></TextInput>
-
-
-
-
-            <Text
-            style={styles.texto1}
             
-            
-            >Cadastro</Text>
-            <Button
-            title="Criar conta"
-            onPress={() => navigation.navigate('Tela02')}
-            >
-
-            </Button>
             </View>
+             <TouchableOpacity 
+              style={styles.caixinha} 
+              onPress={() => navigation.navigate('Tela02')}
+            ><Text style={styles.textobotao}>Ir para Aula</Text></TouchableOpacity>
         </View>
+        
     )
 }
 const styles = StyleSheet.create({
@@ -71,29 +62,42 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  caixa:{
-    backgroundColor: "#ffffffff",
+  caixa: {
+    backgroundColor: '#ffffffff',
     borderRadius: 7,
     height: 47,
     width: 277,
     marginBottom: 7,
-},
-texto1:{
-  textAlign:"center",
-
-},
-texto2:{
-  textAlign:'center',
-  fontFamily: 'The New Roman',
-  fontSize: 27,
-},
-cadastro:{
-  backgroundColor:"#92cfdfff",
-  borderRadius:7,
-  height:307,
-  width:307,
-  alignItems: "center",
-}
-
-
-})
+  },
+  texto1: {
+    textAlign: 'center',
+  },
+  texto2: {
+    textAlign: 'center',
+    fontFamily: 'The New Roman',
+    fontSize: 27,
+  },
+  cadastro: {
+    backgroundColor: '#A65D43',
+    borderRadius: 7,
+    height: 307,
+    width: 307,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  caixinha: {
+    backgroundColor: '#A65D43',
+    width: 277,
+    height: 37,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderRadius: 7,
+    marginTop: 27,
+  },
+  textobotao: {
+    color: '#FFFFFF',
+    fontSize: 17,
+    fontWeight: 'bold',
+    textAlign: 'center',
+  },
+});

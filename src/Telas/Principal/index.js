@@ -1,6 +1,5 @@
 import React from "react";
-import { StyleSheet, Text, View, Button, Image,TextInput } from "react-native";
-
+import { StyleSheet, Text, View, TouchableOpacity } from "react-native";
 export default function Principal({navigation}){
     return(
         <View style={styles.container}>
@@ -34,13 +33,13 @@ export default function Principal({navigation}){
 
           </View>
              <View style={styles.areabotao}>
-            <Button
-            style={styles.botao}
-            title="Começar seu progresso"
-            onPress={() => navigation.navigate('Tela01')}
-            >
-
-            </Button>
+           <TouchableOpacity 
+              style={styles.caixinha} 
+              onPress={() => navigation.navigate('Tela01')}
+              
+            ><Text style={styles.textobotao}>Começar</Text>
+            
+            </TouchableOpacity>
             </View>
             
         </View>
@@ -91,7 +90,8 @@ height: 177,
 backgroundColor: '#A65D43',
 borderRadius: 27,
 alignItems: 'center',
-justifyContent: 'center'
+justifyContent: 'center',
+
 
 },
 area:{
@@ -146,10 +146,25 @@ texto:{
 }, 
  areabotao: {
         marginTop: 37,
-        width: 247,
+        width: 277,
         borderRadius: 7,
-        overflow: 'hidden'
+        overflow: 'hidden',
+       
  }, 
+ caixinha:{
+  backgroundColor: '#A65D43',
+  width: 277,
+  height: 37,
+  justifyContent: 'center',
+  alignItems: 'center'
+ },
+ textobotao:{
+  color: '#ffff',
+  fontSize: 17,
+  fontWeight: 'bold', 
+  textAlign: 'center',
+ 
+ }
 
 
 
